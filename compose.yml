@@ -1,0 +1,10 @@
+services:
+  kanlo-website:
+    image: kanlo-website:latest
+    container_name: kanlo-website
+    restart: unless-stopped
+    environment:
+      HOST: 0.0.0.0
+      PORT: "3000"
+    ports:
+      - "127.0.0.1:3000:3000"
